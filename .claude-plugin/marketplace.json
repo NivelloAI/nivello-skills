@@ -1,0 +1,14 @@
+{
+  "name": "nivello",
+  "owner": {
+    "name": "Nivello",
+    "url": "https://app.nivello.ai"
+  },
+  "plugins": [
+    {
+      "name": "nivello-skills",
+      "source": "./",
+      "description": "Nivello's agent skills — spec a feature into a deliverable → epics → issues tree, and implement issues one at a time with shared agent memory."
+    }
+  ]
+}

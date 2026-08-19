@@ -1,0 +1,22 @@
+{
+  "name": "nivello-skills",
+  "version": "0.1.0",
+  "description": "Nivello's agent skills — spec a feature into a deliverable → epics → issues tree, and implement issues one at a time with shared agent memory.",
+  "author": {
+    "name": "Nivello",
+    "url": "https://app.nivello.ai"
+  },
+  "license": "MIT",
+  "keywords": [
+    "nivello",
+    "issues",
+    "agents",
+    "spec",
+    "implement",
+    "kanban"
+  ],
+  "skills": [
+    "./skills/spec-feature",
+    "./skills/implement"
+  ]
+}
